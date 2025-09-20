@@ -12,7 +12,20 @@ A production-ready, full-stack cybersecurity application that analyzes emails fo
 - 📜 **Analysis History**: Complete audit trail with detailed threat breakdowns
 - 🚀 **Production Ready**: Containerized deployment with PostgreSQL and health checks
 - 🔄 **Graceful Degradation**: Continues operating even when AI services are unavailable
-- 🐳 **Docker Ready**: Easy deployment with Docker Compose
+
+## � Application Screenshots
+
+### Email Analysis Interface
+![Email Analyzer](Images/EmailAnalyzerTab.png)
+*Real-time email threat analysis with AI-powered detection and detailed threat breakdowns*
+
+### Interactive Dashboard
+![Dashboard](Images/Dashboard.png)
+*Statistics overview with threat distribution and system metrics*
+
+### Analysis History
+![History Table](Images/HistoryTab.png)
+*Complete audit trail of analyzed emails with threat scores and timestamps*
 
 ## Quick Start
 
