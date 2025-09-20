@@ -1,0 +1,53 @@
+# Root .gitignore for Email Threat Detection System
+
+# Environment variables and secrets
+.env
+.env.local
+.env.production
+.env.development
+*.key
+secrets/
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Docker volumes and data
+postgres_data/
+docker-volumes/
+
+# Coverage reports
+coverage/
+*.lcov
+.nyc_output
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+tmp/
+
+# Backup files
+*.bak
+*.backup
