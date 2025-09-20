@@ -1,13 +1,17 @@
 # Email Threat Detection System
 
-A full-stack web application that analyzes emails for cybersecurity threats using AI. Built with Django REST Framework backend and React frontend.
+A production-ready, full-stack cybersecurity application that analyzes emails for threats using AI-powered detection. Built with Django REST Framework backend, React frontend, and containerized with Docker.
 
-## Features
+![Tech Stack](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2CA5E0?style=flat&logo=docker&logoColor=white) ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white)
 
-- 🛡️ **AI-Powered Analysis**: Uses OpenAI GPT-4 for intelligent threat detection
-- 📊 **Real-time Dashboard**: View threat statistics and analysis history
-- 🔍 **Pattern Detection**: Advanced pattern matching for common threats
-- 📜 **Analysis History**: Track and review past email analyses
+## ✨ Features
+
+- 🛡️ **AI-Powered Analysis**: Dual-path threat detection with OpenAI GPT-3.5-turbo and pattern-based fallback
+- 📊 **Real-time Dashboard**: Interactive statistics and threat trend visualization
+- 🔍 **Advanced Detection**: Identifies phishing, social engineering, malware, and suspicious URLs
+- 📜 **Analysis History**: Complete audit trail with detailed threat breakdowns
+- 🚀 **Production Ready**: Containerized deployment with PostgreSQL and health checks
+- 🔄 **Graceful Degradation**: Continues operating even when AI services are unavailable
 - 🐳 **Docker Ready**: Easy deployment with Docker Compose
 
 ## Quick Start
