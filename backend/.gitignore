@@ -1,5 +1,5 @@
 # Django Backend .gitignore
-
+.gitignore
 # Django specific
 __pycache__/
 *.py[cod]
